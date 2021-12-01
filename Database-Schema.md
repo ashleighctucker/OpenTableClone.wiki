@@ -10,6 +10,12 @@
 | emailAddress   | varchar   | not null, unique      |
 | hashedPassword | varchar   | not null, unique      |
 
+## Cuisine Type
+| column name    | data type | details               |
+|----------------|-----------|-----------------------|
+| ID             | integer   | primary key, not null |
+| type           | varchar   | not null              |
+
 ## Restaurants 
 | column name    | data type | details               |
 |----------------|-----------|-----------------------|
@@ -34,9 +40,9 @@
 | ID             | integer   | primary key, not null |
 | restaurantId   | integer   | not null              |
 | time_slot      | dateTime  | not null              |
-| party_size     | integer   | not null              |
+| party_size     | integer   |                       |
 | available_size | integer   | not null              |
-| userId         | integer   | not null              |
+| userId         | integer   |                       |
 | booked         | boolean   | not null              |
 
 * userId references Users table 
@@ -64,8 +70,3 @@
 * userId references Users table 
 * restaurantId references Restaurants table 
 
-## Cuisine Type
-| column name    | data type | details               |
-|----------------|-----------|-----------------------|
-| ID             | integer   | primary key, not null |
-| type           | varchar   | not null              |
