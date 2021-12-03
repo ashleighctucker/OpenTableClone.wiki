@@ -1,71 +1,79 @@
 # Database Schema
 
 ## Users
-| column name    | data type | details               |
-|----------------|-----------|-----------------------|
-| ID             | integer   | primary key, not null |
-| username       | varchar   | not null, unique      |
-| firstName      | varchar   | not null              |
-| lastName       | varchar   | not null              |
-| emailAddress   | varchar   | not null, unique      |
-| hashedPassword | varchar   | not null, unique      |
+| column name    | data type    | details               |
+|----------------|--------------|-----------------------|
+| id             | integer      | primary key, not null |
+| username       | varchar(30)  | not null, unique      |
+| firstName      | varchar(100) | not null              |
+| lastName       | varchar(100) | not null              |
+| emailAddress   | varchar(256) | not null, unique      |
+| hashedPassword | bytea        | not null              |
+| created_at     | timestamp    | not null              |
+| updated_at     | timestamp    | not null              |
 
 ## Cuisine Type
-| column name    | data type | details               |
-|----------------|-----------|-----------------------|
-| ID             | integer   | primary key, not null |
-| type           | varchar   | not null              |
+| column name    | data type    | details               |
+|----------------|--------------|-----------------------|
+| id             | integer      | primary key, not null |
+| type           | varchar(100) | not null, unique      |
 
 ## Restaurants 
-| column name    | data type | details               |
-|----------------|-----------|-----------------------|
-| ID             | integer   | primary key, not null |
-| name           | varchar   | not null, unique      |
-| location       | varchar   | not null              |
-| price_point    | varchar   | not null              |
-| phone_number   | varchar   | not null              |
-| open_time      | varchar   | not null              |
-| close_time     | varchar   | not null              |
-| contact_email  | varchar   | not null              |
-| description    | varchar   | not null              |
-| cuisine_type   | varchar   | not null, foreign key |
-| userId         | integer   | not null, foreign key |
+| column name    | data type    | details               |
+|----------------|--------------|-----------------------|
+| id             | integer      | primary key, not null |
+| name           | varchar(256) | not null              |
+| location       | text         | not null              |
+| price_point    | varchar(10)  | not null              |
+| phone_number   | varchar(20)  | not null              |
+| open_time      | varchar(20)  | not null              |
+| close_time     | varchar(20)  | not null              |
+| contact_email  | varchar(100) | not null              |
+| description    | text         | not null              |
+| cuisine_type   | integer      | not null, foreign key |
+| userId         | integer      | not null, foreign key |
+| created_at     | timestamp    | not null              |
+| updated_at     | timestamp    | not null              |
 
 * userId references Users table 
 * cuisine_type references Cuisine Type table 
 
 ## Reservations 
-| column name    | data type | details               |
-|----------------|-----------|-----------------------|
-| ID             | integer   | primary key, not null |
-| restaurantId   | integer   | not null              |
-| time_slot      | dateTime  | not null              |
-| party_size     | integer   |                       |
-| available_size | integer   | not null              |
-| userId         | integer   |                       |
-| booked         | boolean   | not null              |
+| column name    | data type    | details               |
+|----------------|--------------|-----------------------|
+| id             | integer      | primary key, not null |
+| restaurantId   | integer      | not null, foreign key |
+| time_slot      | dateTime     | not null              |
+| party_size     | integer      |                       |
+| available_size | integer      | not null              |
+| userId         | integer      | foreign key           |
+| booked         | boolean      | default False         |
+| created_at     | timestamp    | not null              |
+| updated_at     | timestamp    | not null              |
 
 * userId references Users table 
 * restaurantId references Restaurants table 
 
 ## Reviews 
-| column name    | data type | details               |
-|----------------|-----------|-----------------------|
-| ID             | integer   | primary key, not null |
-| rating         | integer   | not null              |
-| comment        | varchar   | not null              |
-| restaurantId   | integer   | not null              |
-| userId         | integer   | not null              |
+| column name    | data type    | details               |
+|----------------|--------------|-----------------------|
+| id             | integer      | primary key, not null |
+| rating         | integer      | not null              |
+| comment        | text         |                       |
+| restaurantId   | integer      | not null              |
+| userId         | integer      | not null              |
+| created_at     | timestamp    | not null              |
+| updated_at     | timestamp    | not null              |
 
 * userId references Users table 
 * restaurantId references Restaurants table 
 
-## Favorites 
-| column name    | data type | details               |
-|----------------|-----------|-----------------------|
-| ID             | integer   | primary key, not null |
-| restaurantId   | integer   | not null              |
-| userId         | integer   | not null              |
+## Favorites (join table)
+| column name    | data type    | details               |
+|----------------|--------------|-----------------------|
+| id             | integer      | primary key, not null |
+| restaurantId   | integer      | not null              |
+| userId         | integer      | not null              |
 
 * userId references Users table 
 * restaurantId references Restaurants table 
