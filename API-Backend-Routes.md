@@ -3,6 +3,7 @@
 ***
 
 ## Restaurants
+
 * As a user of the site, I can see the current Restaurants
 * * GET `/restaurants`
 * As a user of the site, I can see a single Restaurant
