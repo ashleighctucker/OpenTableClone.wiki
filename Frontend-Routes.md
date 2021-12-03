@@ -36,7 +36,7 @@
 ** This will render all current reservations, will have option to edit them, which will bring up modal (can also delete them here)
 ** Also render favorites, can unfavorite from here (if this doesn't look bad we can get rid of the favorites route potentially)
 
-* * We will only require login/signup redirect when trying to book a reservation or leave a review 
+** We will only require login/signup redirect when trying to book a reservation or leave a review 
 
 ## Navbar Notes
 ** Logo on left 
