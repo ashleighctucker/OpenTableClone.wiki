@@ -7,7 +7,7 @@
 * `/signup`
 
 ## Login (modal)
-* `/login'
+* `/login`
 
 ## Home Page
 * `/home`
