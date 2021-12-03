@@ -48,7 +48,7 @@
 * As a logged in user, I can un-favorite a Restaurant
 * * DELETE `/favorites/:id`
 
-## SEARCH
+## Search
 
 * As a user, I can search for Restaurants
 * * GET `/search/:term`
