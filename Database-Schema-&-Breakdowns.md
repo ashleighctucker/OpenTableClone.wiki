@@ -7,7 +7,7 @@
 | username       | varchar(30)  | not null, unique      |
 | firstName      | varchar(100) | not null              |
 | lastName       | varchar(100) | not null              |
-| emailAddress   | varchar(256) | not null, unique      |
+| email          | varchar(256) | not null, unique      |
 | hashedPassword | bytea        | not null              |
 | created_at     | timestamp    | not null              |
 | updated_at     | timestamp    | not null              |
