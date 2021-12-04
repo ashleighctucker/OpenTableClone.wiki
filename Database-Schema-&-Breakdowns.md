@@ -9,8 +9,7 @@
 | lastName       | varchar(100) | not null              |
 | email          | varchar(256) | not null, unique      |
 | hashedPassword | bytea        | not null              |
-| created_at     | timestamp    | not null              |
-| updated_at     | timestamp    | not null              |
+
 
 ## Cuisine Type
 | column name    | data type    | details               |
