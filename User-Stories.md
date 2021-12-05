@@ -1,7 +1,7 @@
 ## Users
 ### Sign up
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
-  * When I'm on the `/signup` page: _(modal pop up not page for sign up!)_
+  * When I'm on the `/signup` page: **_(modal pop up not page for sign up!)_**
     * I would like to be able to enter my email, username, first name, last name, and preferred password on a clearly laid out form.
     * I would like the website to log me in upon successful completion of the sign-up form.
 * When I enter invalid data on the sign-up form:
@@ -44,21 +44,21 @@
 
 ### Edit Restaurant 
 * As a logged in user, I would like to be able to edit the details of restaurants that I have created
-* When on the restaurant edit page, `/restaurants/:restaurantId/edit`: (will use modal pop up to edit details, unless to big)
+* When on the restaurant edit page, `/restaurants/:restaurantId/edit`: **_(will use modal pop up to edit details, unless to big_**)
   * I would like to be able to change the any of details about my restaurant (contact info, name, hours etc.)
 
 ## Delete Restaurant 
 * As a logged in user, I would like to be able to delete a restaurant I have created 
 * When on the restaurant edit page, `/restaurants/:restaurantId/edit`:
-  * I would like to have the option to delete the restaurant and be redirected back to the main page (should bring up a modal to confirm that you want to delete the restaurant with a message that it cannot be undone)
+  * I would like to have the option to delete the restaurant and be redirected back to the main page **_(should bring up a modal to confirm that you want to delete the restaurant with a message that it cannot be undone)_**
 
 ### Select Restaurant 
 * As a user, I would like to view a restaurants details page 
   * While on the details page or a specific restaurant, `/restaurant/:restaurantId`, I would like to be able to:
     * See all of the information about the restaurant 
     * See cover photo or a default photo if no cover photo was provided 
-    * See reviews for this restaurant, option to leave a review (will pull up a signup modal if not logged in)
-    * See available reservations for this restaurant, option to book a table if logged in, if not a button to pull up a signup modal 
+    * See reviews for this restaurant, option to leave a review **_(will pull up a signup modal if not logged in)_**
+    * See available reservations for this restaurant, option to book a table if logged in, if not a button to **_pull up a signup modal_**
     * If I am logged in AND the user who created/ "owns" this restaurant, I will see button that links to page to edit the reservations  and other details for the restaurant, also will not have the option to leave a review on my own restaurant
 
 ### Search Restaurants 
@@ -71,37 +71,42 @@
 ## Reservations (restaurant owners)
 ### Create a new Reservation
 * As a logged in user, I would like to be able to create reservations for the restaurants I own
-* On the restaurant edit page, `/restaurants/:restaurantId/edit`: (modal for create reservations?)
+* On the restaurant edit page, `/restaurants/:restaurantId/edit`: **_(modal for create reservations?)_**
   * I would like to be able to create reservations with time slots and party sizes  
 
 ### Edit Reservations 
 * As a logged in user, I would like to be able to edit the reservations I previously added to my restaurant 
-* On the restaurant edit page, `/restaurants/:restaurantId/edit`: (modal pop up for editing a single reservation entry)
+* On the restaurant edit page, `/restaurants/:restaurantId/edit`: **_(modal pop up for editing a single reservation entry)_**
   * Edit the time of the reservation  
   * Edit the number of people per reservation 
+
+### Delete Reservations
+* As a logged in user, I would like to be able to delete reservations I previously added to my restaurant 
+* On the restaurant edit page, `/restaurants/:restaurantId/edit`: **_(should pop up confirmation modal if the reservation is booked and provide email of user who booked reservation)_**
+  * Delete a specified reservation 
+  
 
 ## Reservations (customers)
 ### Book an available Reservation
 * As logged in user, I would like to be able to book available reservations:
-* On the restaurant page, `/restaurants/:restaurantId`: (modal po
+* On the restaurant page, `/restaurants/:restaurantId`: **_(modal pop up for booking a reservation)_**
   * Select an available reservation slot and reserve the time
   * Select the number of people in my party 
   * Leave an optional note
 
 ### Edit Reservations 
 * As logged in user, I would like to be able to edit my previously booked reservations:
-* On my profile page, `/profile` I would like to be able to: (will use modal pop up)
+* On my profile page, `/profile` I would like to be able to: **_(will use modal pop up to edit existing reservation)_**
   * Edit the time of my reservation
-  * Edit the party number for my reservation 
+  * Edit the party number for my reservation
+  * Edit the note for the reservation 
 
 ### Delete Reservations
 * As a logged in user, I would like to be able to delete reservations of restaurants that I have created 
-* On the reservation page, as the restaurant owner, I would like to be able to:
+* On my profile page, `/profile` I would like to be able to: 
   * Delete a specified reservation 
-  * Ensure that the time is no longer available to reserve
-* On the reservation page, as a customer, I would like to be able to:
-  * Delete a specified reservation 
-  * Ensure that the time is now available to reserve for other customers
+
+***
 
 ## Ratings / Reviews
 ### Create Review / Rating
