@@ -18,38 +18,38 @@
 ## Reviews
 
 * As a logged in user, can leave/create a review for a Restaurant 
-* * POST `/restaurants/reviews`
+  * POST `/restaurants/reviews`
 * As a logged in user, I can edit my previous reviews
-* * PUT `/reviews/:id`
+  * PUT `/reviews/:id`
 * As a logged in user, I can delete my previous reviews
-* * DELETE `/reviews/:id`
+  * DELETE `/reviews/:id`
 
 ## Reservations
 
 * As a restaurant owner, I can create Reservations on my Restaurant 
-* * POST `/restaurants/reservations`
+  * POST `/restaurants/reservations`
 * As a restaurant owner, I can edit Reservations on my Restaurant 
-* * PUT `/reservations/:id`
+  * PUT `/reservations/:id`
 * As a restaurant owner, I can delete Reservations on my Restaurant 
-* * DELETE `/reservations/:id`
+  * DELETE `/reservations/:id`
 * As a customer, I can reserve a Reservation 
-* * PUT `/restaurants/:restaurantId/reservations/:reservationId`
+  * PUT `/restaurants/:restaurantId/reservations/:reservationId`
 * As a customer, I can edit my Reservation 
-* * PUT `/restaurants/:restaurantId/reservations/:reservationId`
+  * PUT `/restaurants/:restaurantId/reservations/:reservationId`
 * As a customer, I can delete my Reservation (does not actually delete entry in db, flips boolean, removes userID, removes party_size)
-* * DELETE `/restaurants/:restaurantId/reservations/:reservationId`
+  * DELETE `/restaurants/:restaurantId/reservations/:reservationId`
 
 ## Favorites
 
 * As a logged in user, I can see my favorite Restaurants
-* * GET `/users/:userId/favorites`
+  * GET `/users/:userId/favorites`
 * As a logged in user, I can favorite a Restaurant
-* * POST `/users/:userId/favorites`
+  * POST `/users/:userId/favorites`
 * As a logged in user, I can un-favorite a Restaurant
-* * DELETE `/favorites/:id`
+  * DELETE `/favorites/:id`
 
 ## Search
 
 * As a user, I can search for Restaurants
-* * GET `/search/:term`
+  * GET `/search/:term`
 
