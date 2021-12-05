@@ -5,15 +5,15 @@
 ## Restaurants
 
 * As a user of the site, I can see the current Restaurants
-* * GET `/restaurants` (eager load Reviews and Reservations)
+  * GET `/restaurants` (eager load Reviews and Reservations)
 * As a user of the site, I can see a single Restaurant (may not be necessary because of Redux tbd)
-* * GET `/restaurants/:id`
+  * GET `/restaurants/:id`
 * As a logged in user, can create a new Restaurant entry
-* * POST `/restaurants`
+  * POST `/restaurants`
 * As a logged in user, and if the you originally created the Restaurant, you can edit a Restaurant entry
-* * PUT `/restaurants/:id`
+  * PUT `/restaurants/:id`
 * As a logged in user, and if the you originally created the Restaurant, you can delete a Restaurant entry
-* * DELETE `/restaurants/:id`
+  * DELETE `/restaurants/:id`
 
 ## Reviews
 
