@@ -27,7 +27,7 @@
 ## Reservations
 
 * As a restaurant owner, I can create Reservations on my Restaurant 
-  * POST `/restaurants/reservations`
+  * POST `/restaurants/:id/reservations`
 * As a restaurant owner, I can edit Reservations on my Restaurant 
   * PUT `/reservations/:id`
 * As a restaurant owner, I can delete Reservations on my Restaurant 
