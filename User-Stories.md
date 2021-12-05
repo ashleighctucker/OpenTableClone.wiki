@@ -110,33 +110,33 @@
 
 ## Ratings / Reviews
 ### Create Review / Rating
-* As a logged in user, I would like to create a review for a restaurant 
-* When I am on a restaurant page:
+* As a logged in user, I would like to be able to create a review for a restaurant (*not the restaurant owner)
+* When I am on a restaurant page, '/restaurants/:restaurantId':
   * I would like to see previous reviews left by other users 
   * I would like a space to write my review, and select a rating for the restaurant 
   * I would like to review to populate without reloading the page 
-  * If I have selected a rating, but have left no text, I would like the website to import my of validations I failed to pass, and repopulate the form with the valid entries to try again
 
 ### Edit Review / Rating
 * As a logged in user, I would like to be able to edit reviews that I have already left 
-* When I am on the restaurant page:
+* When I am on the restaurant page, `/restaurants/:restaurantId`: **_(modal pop up for edit review)_**
   * I would like to see my reviews, and have the option to edit them 
   * I would like to be able to edit the text of my reviews, and change my ratings 
   * When I submit the review, I would like the edits to populate on the page without reloading 
 
 ### Delete Review / Rating 
 * As a logged in user, I would like to be able to delete reviews that I have already left 
-* When I am on the restaurant page, I would like the option to delete my previous reviews
+* When I am on the restaurant page, `/restaurants/:restaurantId`:
+  * I would like the option to delete my previous reviews **_(brings up modal confirming delete, that it cannot be undone)_**
   * I would like the deletion to populate without having to reload the page 
 
 ## Favorites 
 ### Create Favorite
-* As a logged in user, I would like to be able to select a restaurant to favorite
+* As a logged in user, I would like to be able favorite a restaurant
 * I would like a visual indicator that the restaurant is one of my favorites 
-* I would like to see my favorite restaurants in a list on my profile 
+* I would like to see my favorite restaurants in a list on my profile (or on a favorites page)
 
 ### Delete Favorite
-* As a logged in user, I would like to be able to delete favorites from restaurants 
+* As a logged in user, I would like to be able to delete favorites/ "un-favorite" a restaurant
 * I no longer want to see the favorites indicator on the restaurant 
 * I would like the restaurant to no longer be in my favorites list 
 
