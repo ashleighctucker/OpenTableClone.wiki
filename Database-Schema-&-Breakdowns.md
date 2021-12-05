@@ -29,6 +29,7 @@
 | close_time     | varchar(20)  | not null              |
 | contact_email  | varchar(100) | not null              |
 | description    | text         | not null              |
+| cover_photo    | archer(256)  |                       |
 | cuisine_type   | integer      | not null, foreign key |
 | userId         | integer      | not null, foreign key |
 | created_at     | timestamp    | not null              |
