@@ -1,3 +1,6 @@
+
+***
+
 ## Users
 ### Sign up
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
@@ -128,6 +131,8 @@
 * When I am on the restaurant page, `/restaurants/:restaurantId`:
   * I would like the option to delete my previous reviews **_(brings up modal confirming delete, that it cannot be undone)_**
   * I would like the deletion to populate without having to reload the page 
+
+***
 
 ## Favorites 
 ### Create Favorite
