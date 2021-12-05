@@ -48,6 +48,7 @@
 | available_size | integer      | not null              |
 | userId         | integer      | foreign key           |
 | booked         | boolean      | default False         |
+| notes          | text         |                       |
 | created_at     | timestamp    | not null              |
 | updated_at     | timestamp    | not null              |
 
