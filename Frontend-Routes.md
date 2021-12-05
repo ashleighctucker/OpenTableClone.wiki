@@ -45,8 +45,4 @@
 
  We will only require login/signup redirect when trying to book a reservation or leave a review 
 
-## Navbar Notes
-  * Logo on left 
-  * Search in middle
-  * If logged out, log in and sign up buttons on the right
-  * If logged in, display first name and link to profile page (maybe like to favorites with a little star icon)
+
