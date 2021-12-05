@@ -16,7 +16,7 @@
   * Add hover effect or transform of some kind to restaurant cards (css)
 
 
-## Restaurant Pages (customer)
+## Restaurant Pages 
 * `/restaurants/:restaurantId`
   * This page will render Restaurant info, available reservations, reviews (button to book a reservation, modal pop up) 
   * Conditionally render ability to add reservations to restaurant if you created it
@@ -24,6 +24,13 @@
 ## Add Restaurant (page)
 * `/restaurants/new`
   * You can't get here if you aren't logged in
+
+## Edit Restaurant 
+* `/restaurants/:restaurantId/edit`
+  * Will have the option to edit my restaurant's details (maybe a modal for that?)
+  * Will have a button to delete the restaurant (with confirm modal)
+  * Will have option to create new available reservations for my restaurant (modal?)
+
 
 ## Search Results
 * `/search-results`
