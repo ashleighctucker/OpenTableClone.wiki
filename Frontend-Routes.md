@@ -17,7 +17,7 @@
 
 
 ## Restaurant Pages (customer)
-* `/restaurant/:restaurantId`
+* `/restaurants/:restaurantId`
   * This page will render Restaurant info, available reservations, reviews (button to book a reservation, modal pop up) 
   * Conditionally render ability to add reservations to restaurant if you created it
 
