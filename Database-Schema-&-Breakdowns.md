@@ -24,7 +24,7 @@
 | name           | varchar(256) | not null              |
 | location       | text         | not null              |
 | price_point    | integer      | not null              |
-| phone_number   | varchar(20)  | not null              |
+| phone_number   | varchar(20)  | not null unique       |
 | open_time      | varchar(20)  | not null              |
 | close_time     | varchar(20)  | not null              |
 | contact_email  | varchar(100) | not null              |
