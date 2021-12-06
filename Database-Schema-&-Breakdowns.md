@@ -23,7 +23,7 @@
 | id             | integer      | primary key, not null |
 | name           | varchar(256) | not null              |
 | location       | text         | not null              |
-| price_point    | varchar(10)  | not null              |
+| price_point    | integer      | not null              |
 | phone_number   | varchar(20)  | not null              |
 | open_time      | varchar(20)  | not null              |
 | close_time     | varchar(20)  | not null              |
@@ -43,7 +43,8 @@
 |----------------|--------------|-----------------------|
 | id             | integer      | primary key, not null |
 | restaurantId   | integer      | not null, foreign key |
-| time_slot      | dateTime     | not null              |
+| time_slot      | varchar(20)  | not null              |
+| date           | dateTime     | not null              |
 | party_size     | integer      |                       |
 | available_size | integer      | not null              |
 | userId         | integer      | foreign key           |
