@@ -44,7 +44,7 @@
 | id             | integer      | primary key, not null |
 | restaurantId   | integer      | not null, foreign key |
 | time_slot      | varchar(20)  | not null              |
-| date           | dateTime     | not null              |
+| date           | date     | not null              |
 | party_size     | integer      |                       |
 | available_size | integer      | not null              |
 | userId         | integer      | foreign key           |
