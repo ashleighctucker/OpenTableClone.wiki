@@ -38,6 +38,8 @@
   * PUT `/restaurants/:restaurantId/reservations/:reservationId`
 * As a customer, I can delete my Reservation (does not actually delete entry in db, flips boolean, removes userID, removes party_size)
   * DELETE `/restaurants/:restaurantId/reservations/:reservationId`
+* As a logged in user, I can see my reservations
+  * GET `/users/:userId/reservations`
 
 ## Favorites
 
