@@ -1,8 +1,5 @@
 # Database Schema
 
-![db_schema](https://github.com/ashleighctucker/OpenTableClone/blob/main/db_schemas/db_schema.png)
-
-![db_schem_w_highlights](https://github.com/ashleighctucker/OpenTableClone/blob/main/db_schemas/schema_w_highlights.png)
 
 ## Users
 | column name    | data type    | details               |
@@ -83,4 +80,8 @@
 
 * userId references Users table 
 * restaurantId references Restaurants table 
+
+![db_schema](https://github.com/ashleighctucker/OpenTableClone/blob/main/db_schemas/db_schema.png)
+
+![db_schem_w_highlights](https://github.com/ashleighctucker/OpenTableClone/blob/main/db_schemas/schema_w_highlights.png)
 
